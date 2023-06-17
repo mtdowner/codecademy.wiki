@@ -15,11 +15,7 @@ A preview of the page is available [here](https://content.codecademy.com/program
 
 If you get stuck during this project or would like to see an experienced developer work through it, click "Get Unstuck" to see a project walkthrough video.
 
-------------
-
-__Tasks__
-
-------------
+## Tasks
 
 1.  [x] Download the [design mock](https://content.codecademy.com/programs/freelance-one/excursion/mocks/excursion.png?_gl=1*1ewwq58*_ga*MDY2MzcwNTU2OS4xNjc1OTkyODMw*_ga_3LRZM6TM9L*MTY4NjYwOTA0NS4xOS4wLjE2ODY2MDkwNDUuNjAuMC4w) and [redline mock](https://content.codecademy.com/programs/freelance-one/excursion/mocks/excursion_redline.png?_gl=1*1ewwq58*_ga*MDY2MzcwNTU2OS4xNjc1OTkyODMw*_ga_3LRZM6TM9L*MTY4NjYwOTA0NS4xOS4wLjE2ODY2MDkwNDUuNjAuMC4w). Review these, and think about how you might implement the web page with HTML and CSS.
 
