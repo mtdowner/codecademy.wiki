@@ -53,9 +53,9 @@ If you’re not sure what content to include, use this example as inspiration:
 
 [Example website](https://priceless-kepler-06d70c.netlify.app/)
 
-To do:
+### To do:
 
-- [x] Plan your project
+- [x] **Plan your project**
 
 Visualize your end result. What is it built with? What can it do? Make sure that it satisfies all of the project objectives.
 
@@ -63,6 +63,51 @@ Make a timeline for yourself and avoid the temptation to build things that aren�
 
 The following tasks will help you identify natural break points.
 
-- [x]
+- [x] **Wireframe your website**
 
+Using pencil and paper, or a wireframing software of your choice, draft what you’d like your portfolio to look like.
 
+Think about what the main components of the site will be and how you would like to see them arranged on the page. Since you will be building multiple pages, make sure to create wireframes for each page.
+
+Main components that you will want to include:
+
+**A main header**
+**Navigation to take you to all the pages on your site**
+**A picture **and title for each project
+
+- [ ] **Create files and deploy it locally**
+
+On your computer, create a directory to hold your files and create each file. Deploy your code locally to see what it looks like in the browser.
+Create an index.html, style.css, and script.js files. If you’re creating additional pages, make sure to add additional .html files to represent that content.
+
+Using the VSCode text editor, write a few lines of HTML code (this does not need to be the start of your project, but it can be if you’d like.) Deploy your code locally by clicking on the index.html file and viewing it in the browser. You’ll want to do this continuously as you work on your project.
+
+- [ ] **Version control**
+
+Set up Git tracking in your directory and make sure to add and commit changes as you make them.
+
+Set up Git tracking with
+`git init PROJECTNAME`
+
+Stage changes with:
+`git add FILENAME`
+
+Commit changes with:
+`git commit -m "MESSAGE"`
+
+- [ ] **Build the Home Page**
+
+The home page will be the main page that users visit. It should prominently feature your name, along with a selection of several projects that you are most proud of. Each project should have a picture, a summary of the project, and the technology used to build it.
+
+If you’re not sure what content to include, use this example as inspiration: Example website
+
+Your project should not look exactly like this one, but it should help you get a sense of what you might want to include.
+
+Make sure to use your knowledge of semantic HTML.
+
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
