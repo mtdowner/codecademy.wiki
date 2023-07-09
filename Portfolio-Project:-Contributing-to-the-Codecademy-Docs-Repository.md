@@ -1,4 +1,4 @@
-# [Contributing to the Codecademy docs repository](https://www.codecademy.com/courses/learn-git/kanban_projects/contributing-to-the-codecademy-docs-repository)
+# [Contributing to the Codecademy Docs Repository](https://www.codecademy.com/courses/learn-git/kanban_projects/contributing-to-the-codecademy-docs-repository)
 
 In this project, you will create and submit an entry to [Codecademy Docs](https://www.codecademy.com/resources/docs) on a chosen topic.
 
