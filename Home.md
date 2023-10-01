@@ -33,7 +33,7 @@ Improve upon your static site by incorporating principles of web design, respons
 - [x] Improved Styling with CSS
 - [x] Fundamentals of Web Design
 - [ ] Making a Website Responsive 80%
-- [ ] CSS Transitions and Animation 33%
+- [x] CSS Transitions and Animation 33%
 
 Certification exam
 **Objective assessment — Part 1**
